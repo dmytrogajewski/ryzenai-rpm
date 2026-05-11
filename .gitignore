@@ -1,0 +1,14 @@
+# Build artifacts (contain AMD's proprietary RPMs as a byproduct).
+/build/
+
+# AMD's proprietary payloads — fetched from AMD's Early Access Lounge.
+# Distributing these is prohibited by AMD's EULA; users must obtain
+# their own copies. See README for download list.
+/downloads/
+
+# Editor / OS noise.
+.DS_Store
+*~
+*.swp
+.idea/
+.vscode/

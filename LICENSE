@@ -1,0 +1,37 @@
+MIT License
+
+Copyright (c) 2026 Dmitriy Gajewski
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+────────────────────────────────────────────────────────────────────────────
+
+NOTE ON SCOPE — this MIT license covers ONLY the wrapper code in this
+repository (spec files, Makefile, scripts, docs). The AMD Ryzen AI
+software stack that this repository PACKAGES (the `ryzen_ai-*.tgz`
+tarball, the `xrt_*.deb` packages, the `xrt_plugin*.deb` plugin) is
+proprietary software owned by Advanced Micro Devices, Inc. and is
+distributed under AMD's own End User License Agreement, available at:
+
+  https://account.amd.com/content/dam/account/en/licenses/download/amd-end-user-license-agreement.pdf
+  https://account.amd.com/content/dam/account/en/licenses/download/ryzen-ai-1.7.1-linux-tpn-license.pdf
+
+Those upstream payloads are NOT included in this repository — you must
+obtain them yourself from AMD's Early Access Lounge. This repository is
+solely a Fedora-compatible packaging shim.
